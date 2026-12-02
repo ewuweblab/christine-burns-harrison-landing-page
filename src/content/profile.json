@@ -1,47 +1,47 @@
 {
   "name": "Christine Burns Harrison",
   "bio": "CEO & Founder of Posted Consulting. Social media marketing and public relations for small businesses in Spokane, Coeur d'Alene, and the greater Eastern Washington community. Posted. Published. Perfected.",
-  "avatar": "/images/avatar/christine-burns.jpg",
+  "avatar": "/images/avatar/avatar.jpg",
   "links": [
     {
       "label": "Book a Free 30-Minute Consultation",
       "href": "https://postedconsulting.com/contact-posted-consulting/",
-      "icon": "/images/icons/calendar.svg"
+      "icon": "/images/icons/links/0/icon.svg"
     },
     {
-      "label": "Posted Consulting Website",
+      "label": "Posted Consulting",
       "href": "https://postedconsulting.com/",
-      "icon": "/images/icons/website.svg"
+      "icon": "/images/icons/links/1/icon.svg"
     },
     {
       "label": "LinkedIn",
       "href": "https://www.linkedin.com/in/christineburns1",
-      "icon": "/images/icons/linkedin.svg"
+      "icon": "/images/icons/links/2/icon.svg"
     },
     {
       "label": "Instagram",
       "href": "https://www.instagram.com/postedconsulting/",
-      "icon": "/images/icons/instagram.svg"
+      "icon": "/images/icons/links/3/icon.svg"
     },
     {
       "label": "Facebook",
       "href": "https://www.facebook.com/postedconsulting/",
-      "icon": "/images/icons/facebook.svg"
+      "icon": "/images/icons/links/4/icon.svg"
     },
     {
-      "label": "Email: workwithus@postedconsulting.com",
+      "label": "WorkWithUs@PostedConsulting.com",
       "href": "mailto:workwithus@postedconsulting.com",
-      "icon": "/images/icons/contact.svg"
+      "icon": "/images/icons/links/5/icon.svg"
     },
     {
-      "label": "Call (208) 820-4208",
+      "label": "(208) 820-4208",
       "href": "tel:+12088204208",
-      "icon": "/images/icons/phone.svg"
+      "icon": "/images/icons/links/6/icon.svg"
     },
     {
       "label": "304 W. Pacific Ave. Suite 210, Spokane, WA",
       "href": "https://www.google.com/maps/search/?api=1&query=304+W+Pacific+Ave+Suite+210+Spokane+WA+99201",
-      "icon": "/images/icons/location.svg"
+      "icon": "/images/icons/links/7/icon.svg"
     }
   ]
 }

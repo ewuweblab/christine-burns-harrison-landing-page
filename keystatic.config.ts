@@ -1,4 +1,5 @@
 import { config, fields, singleton } from '@keystatic/core';
+import profile from './src/content/profile.json';
 
 // Where the admin saves content:
 // - `npm run dev`: local storage. Saving writes straight to the files on disk,
@@ -18,7 +19,9 @@ export default config({
     project: KEYSTATIC_CLOUD_PROJECT,
   },
   ui: {
-    brand: { name: 'Links page' },
+    // The dashboard title shows the profile's name (read when the site is
+    // built, or on reload in `npm run dev`).
+    brand: { name: profile.name || 'Links page' },
   },
   singletons: {
     profile: singleton({
