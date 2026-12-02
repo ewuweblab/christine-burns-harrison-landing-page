@@ -1,0 +1,47 @@
+{
+  "name": "Christine Burns Harrison",
+  "bio": "CEO & Founder of Posted Consulting. Social media marketing and public relations for small businesses in Spokane, Coeur d'Alene, and the greater Eastern Washington community. Posted. Published. Perfected.",
+  "avatar": "/images/avatar/christine-burns.jpg",
+  "links": [
+    {
+      "label": "Book a Free 30-Minute Consultation",
+      "href": "https://postedconsulting.com/contact-posted-consulting/",
+      "icon": "/images/icons/calendar.svg"
+    },
+    {
+      "label": "Posted Consulting Website",
+      "href": "https://postedconsulting.com/",
+      "icon": "/images/icons/website.svg"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/christineburns1",
+      "icon": "/images/icons/linkedin.svg"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/postedconsulting/",
+      "icon": "/images/icons/instagram.svg"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.facebook.com/postedconsulting/",
+      "icon": "/images/icons/facebook.svg"
+    },
+    {
+      "label": "Email: workwithus@postedconsulting.com",
+      "href": "mailto:workwithus@postedconsulting.com",
+      "icon": "/images/icons/contact.svg"
+    },
+    {
+      "label": "Call (208) 820-4208",
+      "href": "tel:+12088204208",
+      "icon": "/images/icons/phone.svg"
+    },
+    {
+      "label": "304 W. Pacific Ave. Suite 210, Spokane, WA",
+      "href": "https://www.google.com/maps/search/?api=1&query=304+W+Pacific+Ave+Suite+210+Spokane+WA+99201",
+      "icon": "/images/icons/location.svg"
+    }
+  ]
+}
